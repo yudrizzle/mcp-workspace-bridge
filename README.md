@@ -6,7 +6,7 @@
 
 Zero runtime dependencies · Node.js 20+ · root-confined · stdio transport
 
-[![CI](https://github.com/yu-fde/mcp-workspace-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/yu-fde/mcp-workspace-bridge/actions/workflows/ci.yml)
+[![CI](https://github.com/yudrizzle/mcp-workspace-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/yudrizzle/mcp-workspace-bridge/actions/workflows/ci.yml)
 [![Node.js 20+](https://img.shields.io/badge/node-%E2%89%A520-3c873a?logo=node.js&logoColor=white)](package.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-38bdf8.svg)](LICENSE)
 
@@ -42,7 +42,7 @@ All paths are **relative to the configured workspace root**. Responses are struc
 Requires Node.js 20 or newer. There is nothing to install.
 
 ```bash
-git clone https://github.com/yu-fde/mcp-workspace-bridge.git
+git clone https://github.com/yudrizzle/mcp-workspace-bridge.git
 cd mcp-workspace-bridge
 node bin/mcp-workspace-bridge.js --root /absolute/path/to/your/workspace
 ```
