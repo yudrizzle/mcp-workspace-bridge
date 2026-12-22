@@ -1,0 +1,31 @@
+{
+  "name": "mcp-workspace-bridge",
+  "version": "0.1.0",
+  "description": "A zero-dependency, read-only MCP server that gives AI assistants scoped access to a local workspace.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "mcp-workspace-bridge": "bin/mcp-workspace-bridge.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/mcp-workspace-bridge.js",
+    "test": "node --test",
+    "check": "node --check bin/mcp-workspace-bridge.js && node --check src/server.js && node --check src/workspace.js && node --check src/tools.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "developer-tools",
+    "read-only"
+  ]
+}
